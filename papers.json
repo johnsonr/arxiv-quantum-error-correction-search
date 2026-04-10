@@ -1,0 +1,92 @@
+[
+  {
+    "arxiv_id": "2604.06319",
+    "title": "Heterogeneous architectures enable a 138x reduction in physical qubit requirements for fault-tolerant quantum computing under detailed accounting",
+    "url": "https://arxiv.org/abs/2604.06319",
+    "type": "new",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["architecture", "fault-tolerance", "overhead-reduction", "QEC"],
+    "abstract": "Quantum computer hardware is predicted to scale over hundreds of thousands of qubits coming online in the next decade. Despite significant theoretical and experimental QEC progress, quantum computer architecture has suffered a significant gap, with bottom-up physical-device-driven challenges largely disconnected from top-down QEC-code-driven considerations. In this work, we unify these two views, presenting a complete heterogeneous quantum computing architecture incorporating task-specific hardware modules, achieving a 138x reduction in physical qubit requirements under detailed accounting."
+  },
+  {
+    "arxiv_id": "2604.06565",
+    "title": "Discrete-variable assisted error correction of continuous-variable quantum information",
+    "url": "https://arxiv.org/abs/2604.06565",
+    "type": "new",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["bosonic-codes", "CV-QEC", "GKP", "DV-ancilla"],
+    "abstract": "Robust continuous-variable (CV) quantum information processing requires correcting realistic errors in bosonic systems, but all existing schemes rely on auxiliary Gottesman-Kitaev-Preskill (GKP) states which the preparation and operation are demanding in many platforms. In this work, we propose a novel CV quantum error correction (QEC) scheme that utilizes a broadly accessible resource: discrete-variable (DV) ancilla. Our scheme extracts information about CV displacement to the DV ancilla, measuring and correcting errors without requiring GKP states."
+  },
+  {
+    "arxiv_id": "2604.06604",
+    "title": "Quantifying magic via quantum (alpha,beta) Jensen-Shannon divergence",
+    "url": "https://arxiv.org/abs/2604.06604",
+    "type": "new",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["magic-states", "fault-tolerance", "resource-theory", "stabilizer"],
+    "abstract": "Magic states play an important role in fault-tolerant quantum computation, and so the quantification of magic for quantum states is of great significance. In this work, we propose two new magic quantifiers by introducing two versions of quantum (alpha,beta) Jensen-Shannon divergence based on the quantum (alpha,beta) entropy and the quantum (alpha,beta)-relative entropy, respectively. We derive many desirable properties for our magic quantifiers, and find that they are efficiently computable."
+  },
+  {
+    "arxiv_id": "2604.06679",
+    "title": "Environment-Assisted Decoherence Suppression of Optical Non-Gaussian States",
+    "url": "https://arxiv.org/abs/2604.06679",
+    "type": "new",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["photonic-QEC", "decoherence", "Gaussian-operations", "bosonic"],
+    "abstract": "Optical loss is a common bottleneck in photonic quantum information processing. Here, we demonstrate a Gaussian-only scheme that suppresses loss-induced decoherence for general, unknown optical quantum states. By injecting a squeezed vacuum state into an environment port, the scheme achieves decoherence suppression without demanding non-Gaussian operations."
+  },
+  {
+    "arxiv_id": "2604.06322",
+    "title": "Probing the Planck scale with quantum computation",
+    "url": "https://arxiv.org/abs/2604.06322",
+    "type": "new",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["logical-qubits", "fault-tolerance", "fundamental-physics"],
+    "abstract": "General relativity and quantum mechanics are incompatible at the Planck scale. We quantify the relation between logical qubit count and the extent to which classicality is challenged. We argue that 500 logical qubits are sufficient to reject theories confined to a laboratory, accounting for fault-tolerant overheads."
+  },
+  {
+    "arxiv_id": "2604.06324",
+    "title": "Higher Nishimori Criticality and Exact Results at the Learning Transition of Deformed Toric Codes",
+    "url": "https://arxiv.org/abs/2604.06324",
+    "type": "cross",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["toric-code", "topological-codes", "phase-transition", "decoding"],
+    "abstract": "We revisit a learning-induced tricritical point in the phase diagram of a deformed toric code wavefunction subjected to weak measurements. This setting is exactly dual to a classical Bayesian inference phase diagram of the 2D classical Ising model. We demonstrate that this tricritical point lies on a distinct higher Nishimori line with emergent gauge-invariant formulation, and provide exact analytical results."
+  },
+  {
+    "arxiv_id": "2604.06822",
+    "title": "Non-RS type cyclic MDS codes over finite fields via cyclotomic field reduction",
+    "url": "https://arxiv.org/abs/2604.06822",
+    "type": "new",
+    "feed": "cs.IT",
+    "date": "2026-04-10",
+    "topics": ["MDS-codes", "cyclic-codes", "quantum-codes", "coding-theory"],
+    "abstract": "Cyclic maximum distance separable (MDS) codes are a special subclass of linear codes with important applications in quantum codes, designs and finite geometry. In this paper, we present new constructions of non-Reed-Solomon type cyclic MDS codes using cyclotomic field reduction, relaxing restrictions on parameters found in prior work."
+  },
+  {
+    "arxiv_id": "2604.06889",
+    "title": "Affine Subcode Ensemble Decoding of Linear Block Codes",
+    "url": "https://arxiv.org/abs/2604.06889",
+    "type": "new",
+    "feed": "cs.IT",
+    "date": "2026-04-10",
+    "topics": ["decoding", "ensemble-decoding", "short-block-length", "belief-propagation"],
+    "abstract": "In the short block length regime, ensemble decoding schemes with inherently parallel structure improve error correction performance and reduce latency. We introduce affine subcode ensemble decoding (aSCED), using an ensemble of decoders on both linear and strictly affine subcodes. This generalizes prior ensemble decoding and improves performance at short block lengths relevant to QEC decoders."
+  },
+  {
+    "arxiv_id": "2604.06712",
+    "title": "Broken Quantum: A Systematic Formal Verification Study of Security Vulnerabilities Across the Open-Source Quantum Computing Simulator Ecosystem",
+    "url": "https://arxiv.org/abs/2604.06712",
+    "type": "cross",
+    "feed": "quant-ph",
+    "date": "2026-04-10",
+    "topics": ["security", "simulation", "formal-verification", "software"],
+    "abstract": "We present Broken Quantum, the first comprehensive formal security audit of the open-source quantum computing simulator ecosystem. Applying COBALT QAI -- a four-module static analysis engine backed by the Z3 SMT solver -- we analyze 45 open-source quantum simulation frameworks from 22 organizations spanning 12 countries. We identify 547 security findings (40 CRITICAL, 49 HIGH) across the ecosystem."
+  }
+]
